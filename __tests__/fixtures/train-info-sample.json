@@ -1,0 +1,38 @@
+[
+  {
+    "@id": "urn:ucode:test-ti1",
+    "@type": "odpt:TrainInformation",
+    "dc:date": "2024-01-15T10:00:00+09:00",
+    "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Ginza",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Ginza",
+    "odpt:trainInformationStatus": {
+      "ja": "平常運転",
+      "en": "Normal operation"
+    },
+    "odpt:trainInformationText": {
+      "ja": "現在、平常どおり運転しています。",
+      "en": "Running normally."
+    }
+  },
+  {
+    "@id": "urn:ucode:test-ti2",
+    "@type": "odpt:TrainInformation",
+    "dc:date": "2024-01-15T10:00:00+09:00",
+    "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Marunouchi",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Marunouchi",
+    "odpt:trainInformationStatus": {
+      "ja": "遅延",
+      "en": "Delayed"
+    },
+    "odpt:trainInformationText": {
+      "ja": "荻窪駅での人身事故の影響により、一部の列車に遅れが出ています。",
+      "en": "Some trains are delayed due to a personal injury accident at Ogikubo Station."
+    },
+    "odpt:trainInformationCause": {
+      "ja": "人身事故"
+    },
+    "odpt:resumeEstimate": "2024-01-15T11:00:00+09:00"
+  }
+]

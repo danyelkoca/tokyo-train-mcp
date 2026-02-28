@@ -1,0 +1,45 @@
+[
+  {
+    "@id": "urn:ucode:test-tt1",
+    "@type": "odpt:StationTimetable",
+    "owl:sameAs": "odpt.StationTimetable:TokyoMetro.Ginza.Ginza.TokyoMetro.Shibuya.Weekday",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Ginza",
+    "odpt:station": "odpt.Station:TokyoMetro.Ginza.Ginza",
+    "odpt:railDirection": "odpt.RailDirection:TokyoMetro.Shibuya",
+    "odpt:calendar": "odpt.Calendar:Weekday",
+    "odpt:stationTimetableObject": [
+      {
+        "odpt:departureTime": "05:01",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local"
+      },
+      {
+        "odpt:departureTime": "05:15",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local"
+      },
+      {
+        "odpt:departureTime": "10:30",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local"
+      },
+      {
+        "odpt:departureTime": "12:00",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local"
+      },
+      {
+        "odpt:departureTime": "15:30",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local"
+      },
+      {
+        "odpt:departureTime": "23:45",
+        "odpt:destinationStation": ["odpt.Station:TokyoMetro.Ginza.Shibuya"],
+        "odpt:trainType": "odpt.TrainType:TokyoMetro.Local",
+        "odpt:isLast": true
+      }
+    ]
+  }
+]

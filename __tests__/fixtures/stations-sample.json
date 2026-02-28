@@ -1,0 +1,89 @@
+[
+  {
+    "@id": "urn:ucode:test1",
+    "@type": "odpt:Station",
+    "dc:title": "銀座",
+    "owl:sameAs": "odpt.Station:TokyoMetro.Ginza.Ginza",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Ginza",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:stationCode": "G09",
+    "odpt:stationTitle": {
+      "en": "Ginza",
+      "ja": "銀座",
+      "ko": "긴자",
+      "ja-Hrkt": "ぎんざ",
+      "zh-Hans": "银座",
+      "zh-Hant": "銀座"
+    },
+    "geo:lat": 35.6715,
+    "geo:long": 139.765366,
+    "odpt:connectingRailway": [
+      "odpt.Railway:TokyoMetro.Hibiya",
+      "odpt.Railway:TokyoMetro.Marunouchi"
+    ]
+  },
+  {
+    "@id": "urn:ucode:test2",
+    "@type": "odpt:Station",
+    "dc:title": "新宿",
+    "owl:sameAs": "odpt.Station:TokyoMetro.Marunouchi.Shinjuku",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Marunouchi",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:stationTitle": {
+      "en": "Shinjuku",
+      "ja": "新宿",
+      "ja-Hrkt": "しんじゅく"
+    },
+    "geo:lat": 35.6896,
+    "geo:long": 139.7006,
+    "odpt:connectingRailway": []
+  },
+  {
+    "@id": "urn:ucode:test3",
+    "@type": "odpt:Station",
+    "dc:title": "渋谷",
+    "owl:sameAs": "odpt.Station:TokyoMetro.Ginza.Shibuya",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Ginza",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:stationTitle": {
+      "en": "Shibuya",
+      "ja": "渋谷",
+      "ja-Hrkt": "しぶや"
+    },
+    "geo:lat": 35.659,
+    "geo:long": 139.7016,
+    "odpt:connectingRailway": []
+  },
+  {
+    "@id": "urn:ucode:test4",
+    "@type": "odpt:Station",
+    "dc:title": "東京",
+    "owl:sameAs": "odpt.Station:TokyoMetro.Marunouchi.Tokyo",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Marunouchi",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:stationTitle": {
+      "en": "Tokyo",
+      "ja": "東京",
+      "ja-Hrkt": "とうきょう"
+    },
+    "geo:lat": 35.6812,
+    "geo:long": 139.7671,
+    "odpt:connectingRailway": []
+  },
+  {
+    "@id": "urn:ucode:test5",
+    "@type": "odpt:Station",
+    "dc:title": "新宿三丁目",
+    "owl:sameAs": "odpt.Station:TokyoMetro.Marunouchi.ShinjukuSanchome",
+    "odpt:railway": "odpt.Railway:TokyoMetro.Marunouchi",
+    "odpt:operator": "odpt.Operator:TokyoMetro",
+    "odpt:stationTitle": {
+      "en": "Shinjuku-sanchome",
+      "ja": "新宿三丁目",
+      "ja-Hrkt": "しんじゅくさんちょうめ"
+    },
+    "geo:lat": 35.6883,
+    "geo:long": 139.7055,
+    "odpt:connectingRailway": []
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "tokyo-train-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Tokyo/Japan real-time train data via ODPT API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "tokyo-train-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsc && shx chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "fetch-data": "npx tsx scripts/fetch-static-data.ts"
+  },
+  "keywords": [
+    "mcp",
+    "japan",
+    "train",
+    "transit",
+    "tokyo"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danyelkoca/tokyo-train-mcp.git"
+  },
+  "homepage": "https://github.com/danyelkoca/tokyo-train-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.8.2",
+    "vitest": "^2.1.8",
+    "shx": "^0.3.4"
+  }
+}
